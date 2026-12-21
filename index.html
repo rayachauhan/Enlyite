@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/Logo - Enlyite .png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Enlyite | Energy Word Games</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;700&display=swap" />
+    <style>
+      * { box-sizing: border-box; margin: 0; }
+      body { min-height: 100vh; background: #ffffff; color: #121213; font: 17px/1.5 Nunito, system-ui, sans-serif; display: flex; flex-direction: column; align-items: center; padding: 32px 16px 48px; }
+      header { text-align: center; }
+      header img { width: min(220px, 55vw); height: auto; display: block; margin: 0 auto; }
+      header p { margin-top: 6px; color: #4a4a4a; font-size: 18px; }
+      .games { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px; width: 100%; max-width: 760px; margin-top: 32px; }
+      .game { display: flex; flex-direction: column; gap: 10px; padding: 24px; border-radius: 22px; text-decoration: none; box-shadow: 0 8px 0 rgba(0,0,0,.18); transition: transform .12s; }
+      .game:hover { transform: translateY(-4px); }
+      .game:focus-visible { outline: 3px solid #fbc91c; outline-offset: 3px; }
+      .game h2 { font: 700 32px/1.05 Fredoka, sans-serif; }
+      .game p { font-size: 16px; }
+      .game .play { margin-top: auto; align-self: flex-start; padding: 10px 20px; border-radius: 12px; font: 700 17px Fredoka, sans-serif; }
+      .tiles { display: flex; gap: 5px; }
+      .tiles i { width: 34px; height: 34px; display: grid; place-items: center; font: 700 18px Fredoka, sans-serif; font-style: normal; border-radius: 6px; }
+      .wordle { background: #121213; color: #fff; }
+      .wordle .tiles i { background: #f59e0b; color: #fff; border-radius: 3px; }
+      .wordle .tiles i.y { background: #c9b458; }
+      .wordle .tiles i.g { background: #3a3a3c; }
+      .wordle p { color: #d1d5db; }
+      .wordle .play { background: #fbbf24; color: #121213; }
+      .tetris { background: #8fd9ff; color: #10283a; }
+      .tetris .tiles i { color: #10283a; box-shadow: inset 0 -4px 0 rgba(0,0,0,.2); }
+      .tetris .play { background: #0e4d64; color: #fff; }
+      footer { margin-top: 40px; color: #6b6b6b; font-size: 14px; }
+      @media (prefers-reduced-motion: reduce) { .game { transition: none; } }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img src="./Enlyite Logo.png" alt="Enlyite" />
+      <p>Word games powered by energy</p>
+    </header>
+    <main class="games">
+      <a class="game wordle" href="/enlyitle/">
+        <div class="tiles"><i>W</i><i class="y">A</i><i>T</i><i class="g">T</i><i>S</i></div>
+        <h2>Enlyitle</h2>
+        <p>Guess the five-letter energy word in six tries. Learn what it means when you finish.</p>
+        <span class="play">Play Enlyitle</span>
+      </a>
+      <a class="game tetris" href="/enlyitris/">
+        <div class="tiles"><i style="background:#2ec4f1">S</i><i style="background:#ffd23f">U</i><i style="background:#3ecf6e">N</i></div>
+        <h2>Enlyitris</h2>
+        <p>Stack falling letter blocks and spell words for bonus points. Energy words score extra.</p>
+        <span class="play">Play Enlyitris</span>
+      </a>
+    </main>
+    <footer>Enlyite</footer>
+  </body>
+</html>
